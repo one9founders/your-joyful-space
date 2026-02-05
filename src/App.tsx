@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { AuthProvider } from "@/hooks/useAuth";
 import Index from "./pages/Index";
 import Grants from "./pages/Grants";
+import Bodies from "./pages/Bodies";
 import GrantDetail from "./pages/GrantDetail";
 import Journey from "./pages/Journey";
 import Login from "./pages/Login";
@@ -33,7 +34,7 @@ const App = () => (
             <Route path="/profile" element={<Profile />} />
             <Route path="/search" element={<Search />} />
             {/* Placeholder routes for future phases */}
-            <Route path="/bodies" element={<NotFound />} />
+            <Route path="/bodies" element={<Bodies />} />
             <Route path="/faculty" element={<NotFound />} />
             <Route path="/resources" element={<NotFound />} />
             <Route path="/events" element={<NotFound />} />
