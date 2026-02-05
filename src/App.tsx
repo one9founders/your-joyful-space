@@ -7,6 +7,7 @@ import { AuthProvider } from "@/hooks/useAuth";
 import Index from "./pages/Index";
 import Grants from "./pages/Grants";
 import Bodies from "./pages/Bodies";
+import Faculty from "./pages/Faculty";
 import GrantDetail from "./pages/GrantDetail";
 import Journey from "./pages/Journey";
 import Login from "./pages/Login";
@@ -35,7 +36,7 @@ const App = () => (
             <Route path="/search" element={<Search />} />
             {/* Placeholder routes for future phases */}
             <Route path="/bodies" element={<Bodies />} />
-            <Route path="/faculty" element={<NotFound />} />
+            <Route path="/faculty" element={<Faculty />} />
             <Route path="/resources" element={<NotFound />} />
             <Route path="/events" element={<NotFound />} />
             <Route path="/stories" element={<NotFound />} />
