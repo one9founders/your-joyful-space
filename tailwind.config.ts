@@ -57,6 +57,33 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // IITB Custom Colors
+        iitb: {
+          blue: {
+            DEFAULT: "hsl(var(--iitb-blue))",
+            dark: "hsl(var(--iitb-blue-dark))",
+            light: "hsl(var(--iitb-blue-light))",
+          },
+          gold: {
+            DEFAULT: "hsl(var(--iitb-gold))",
+            dark: "hsl(var(--iitb-gold-dark))",
+            light: "hsl(var(--iitb-gold-light))",
+          },
+        },
+        // Stage colors for journey navigator
+        stage: {
+          ideation: "hsl(var(--stage-ideation))",
+          building: "hsl(var(--stage-building))",
+          launching: "hsl(var(--stage-launching))",
+          scaling: "hsl(var(--stage-scaling))",
+          "giving-back": "hsl(var(--stage-giving-back))",
+        },
+        // Status colors for grants
+        status: {
+          open: "hsl(var(--status-open))",
+          "closing-soon": "hsl(var(--status-closing-soon))",
+          closed: "hsl(var(--status-closed))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
