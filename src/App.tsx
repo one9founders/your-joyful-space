@@ -14,6 +14,7 @@ import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 import Profile from "./pages/Profile";
 import Search from "./pages/Search";
+import Stories from "./pages/Stories";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -39,7 +40,7 @@ const App = () => (
             <Route path="/faculty" element={<Faculty />} />
             <Route path="/resources" element={<NotFound />} />
             <Route path="/events" element={<NotFound />} />
-            <Route path="/stories" element={<NotFound />} />
+            <Route path="/stories" element={<Stories />} />
             <Route path="/opportunities" element={<NotFound />} />
             <Route path="/research" element={<NotFound />} />
             <Route path="/favorites" element={<NotFound />} />
