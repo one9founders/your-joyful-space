@@ -207,13 +207,6 @@ function formatDate(dateStr: string): string {
   });
 }
 
-function formatTime(dateStr: string): string {
-  return new Date(dateStr).toLocaleTimeString('en-IN', {
-    hour: '2-digit',
-    minute: '2-digit',
-  });
-}
-
 function getDaysUntil(dateStr: string): number {
   const now = new Date();
   const target = new Date(dateStr);
