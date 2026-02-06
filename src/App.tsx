@@ -16,6 +16,8 @@ import Profile from "./pages/Profile";
 import Search from "./pages/Search";
 import Stories from "./pages/Stories";
 import Resources from "./pages/Resources";
+import Events from "./pages/Events";
+import Opportunities from "./pages/Opportunities";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -40,9 +42,9 @@ const App = () => (
             <Route path="/bodies" element={<Bodies />} />
             <Route path="/faculty" element={<Faculty />} />
             <Route path="/resources" element={<Resources />} />
-            <Route path="/events" element={<NotFound />} />
+            <Route path="/events" element={<Events />} />
             <Route path="/stories" element={<Stories />} />
-            <Route path="/opportunities" element={<NotFound />} />
+            <Route path="/opportunities" element={<Opportunities />} />
             <Route path="/research" element={<NotFound />} />
             <Route path="/favorites" element={<NotFound />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
