@@ -80,7 +80,7 @@ export function Footer() {
         </div>
 
         <div className="border-t mt-8 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} IITB Startup Ecosystem Navigator. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} E-Cell IIT Bombay. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <Link to="/privacy" className="hover:text-foreground transition-colors">
               Privacy Policy
