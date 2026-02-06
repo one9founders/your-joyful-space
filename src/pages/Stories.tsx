@@ -31,7 +31,7 @@ interface StoriesResponse {
   results: Story[];
 }
 
-const API_BASE = window.location.origin;
+const API_BASE = import.meta.env.VITE_API_URL || window.location.origin;
 
 const sectorColors: Record<string, string> = {
   'Defence & Drones': 'bg-red-100 text-red-800 border-red-200',

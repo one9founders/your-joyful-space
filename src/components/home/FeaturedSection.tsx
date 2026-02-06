@@ -134,7 +134,7 @@ export function FeaturedSection() {
               {successStories.map((story) => (
                 <Link 
                   key={story.id} 
-                  to={`/stories/${story.id}`}
+                  to="/stories"
                   className="block p-3 rounded-lg hover:bg-secondary transition-colors"
                 >
                   <h4 className="font-medium">{story.company}</h4>
@@ -165,7 +165,7 @@ export function FeaturedSection() {
               {trendingResources.map((resource, index) => (
                 <Link 
                   key={resource.id} 
-                  to={`/resources/${resource.id}`}
+                  to="/search"
                   className="flex items-center gap-4 p-3 rounded-lg hover:bg-secondary transition-colors"
                 >
                   <span className="text-2xl font-bold text-muted-foreground/50">

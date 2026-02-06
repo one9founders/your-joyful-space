@@ -374,7 +374,9 @@ export default function Grants() {
                               <div>
                                 <div className="text-lg font-bold text-accent">
                                   {grant.amount_min && grant.amount_max
-                                    ? `${formatAmount(grant.amount_min)} - ${formatAmount(grant.amount_max)}`
+                                    ? grant.amount_min === grant.amount_max
+                                      ? formatAmount(grant.amount_max)
+                                      : `${formatAmount(grant.amount_min)} - ${formatAmount(grant.amount_max)}`
                                     : grant.amount_max
                                     ? `Up to ${formatAmount(grant.amount_max)}`
                                     : grant.amount_min
