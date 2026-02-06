@@ -38,7 +38,7 @@ export function Header() {
         {/* Logos */}
         <Link to="/" className="flex items-center gap-3">
           <img src={ecellLogo} alt="E-Cell IIT Bombay" className="h-10 w-auto" />
-          <img src={enbLogo} alt="EnB Club IIT Bombay" className="h-10 w-auto object-contain" />
+          <img alt="EnB Club IIT Bombay" className="h-10 w-auto object-contain" src="/lovable-uploads/dc243a86-de2d-4690-86f4-75a35f209bb3.png" />
         </Link>
 
         {/* Desktop Navigation */}
