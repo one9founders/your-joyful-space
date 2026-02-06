@@ -5,6 +5,8 @@ import { Button } from '@/components/ui/button';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuSeparator, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { useAuth } from '@/hooks/useAuth';
+import ecellLogo from '@/assets/ecell-logo.png';
+import enbLogo from '@/assets/enb-logo.png';
 const navLinks = [{
   href: '/grants',
   label: 'Grants'
@@ -36,16 +38,15 @@ export function Header() {
         {/* Logos */}
         <Link to="/" className="flex items-center gap-3">
           <img 
-            src="https://ecell.in/assets/images/ecell_logo.png" 
+            src={ecellLogo} 
             alt="E-Cell IIT Bombay" 
-            className="h-8 w-auto"
+            className="h-10 w-auto"
           />
           <img 
-            src="https://www.interiit.in/img/logo_iitb.png" 
-            alt="EnB Club" 
-            className="h-8 w-auto"
+            src={enbLogo} 
+            alt="EnB Club IIT Bombay" 
+            className="h-10 w-auto"
           />
-          <span className="font-semibold text-lg hidden sm:block">Startup Navigator</span>
         </Link>
 
         {/* Desktop Navigation */}
