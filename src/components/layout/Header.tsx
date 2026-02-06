@@ -37,16 +37,8 @@ export function Header() {
       <div className="container flex h-16 items-center justify-between">
         {/* Logos */}
         <Link to="/" className="flex items-center gap-3">
-          <img 
-            src={ecellLogo} 
-            alt="E-Cell IIT Bombay" 
-            className="h-10 w-auto"
-          />
-          <img 
-            src={enbLogo} 
-            alt="EnB Club IIT Bombay" 
-            className="h-10 w-auto"
-          />
+          <img src={ecellLogo} alt="E-Cell IIT Bombay" className="h-10 w-auto" />
+          <img src={enbLogo} alt="EnB Club IIT Bombay" className="h-10 w-auto object-contain" />
         </Link>
 
         {/* Desktop Navigation */}
