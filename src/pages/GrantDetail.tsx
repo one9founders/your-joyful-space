@@ -90,7 +90,9 @@ export default function GrantDetail() {
               <div className="flex flex-col items-start md:items-end gap-2">
                 <div className="text-3xl font-bold text-accent">
                   {grant.amount_min && grant.amount_max
-                    ? `${formatAmount(grant.amount_min)} - ${formatAmount(grant.amount_max)}`
+                    ? grant.amount_min === grant.amount_max
+                      ? formatAmount(grant.amount_max)
+                      : `${formatAmount(grant.amount_min)} - ${formatAmount(grant.amount_max)}`
                     : grant.amount_max
                     ? `Up to ${formatAmount(grant.amount_max)}`
                     : grant.amount_min
